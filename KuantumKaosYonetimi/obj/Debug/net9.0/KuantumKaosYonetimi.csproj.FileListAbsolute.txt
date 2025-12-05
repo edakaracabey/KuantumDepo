@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\bin\Debug\net9.0\KuantumKaosYonetimi.exe
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\bin\Debug\net9.0\KuantumKaosYonetimi.deps.json
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\bin\Debug\net9.0\KuantumKaosYonetimi.runtimeconfig.json
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\bin\Debug\net9.0\KuantumKaosYonetimi.dll
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\bin\Debug\net9.0\KuantumKaosYonetimi.pdb
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\net9.0\KuantumKaosYonetimi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\net9.0\KuantumKaosYonetimi.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\net9.0\KuantumKaosYonetimi.AssemblyInfo.cs
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\net9.0\KuantumKaosYonetimi.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\net9.0\KuantumKaosYonetimi.dll
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\net9.0\refint\KuantumKaosYonetimi.dll
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\net9.0\KuantumKaosYonetimi.pdb
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\net9.0\KuantumKaosYonetimi.genruntimeconfig.cache
+C:\Users\Asus\Desktop\Nesne\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\net9.0\ref\KuantumKaosYonetimi.dll
